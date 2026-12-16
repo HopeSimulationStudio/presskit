@@ -10,10 +10,37 @@
 a{color:var(--pistd)}header.hero{position:relative;background:#2b1a10}header.hero img.bn{display:block;width:100%;height:auto;max-height:620px;object-fit:cover}
 header.hero img.lg{position:absolute;left:3%;top:5%;width:20%;max-height:42%;object-fit:contain;object-position:left top;filter:drop-shadow(0 4px 10px #2b1a1080)}
 .wrap{max-width:1180px;margin:0 auto;padding:28px 20px 60px;display:grid;grid-template-columns:300px minmax(0,1fr);gap:36px}
-.quick{display:flex;gap:8px;flex-wrap:wrap}.quick a{margin:0}.btn:hover{filter:brightness(1.1)}
-section[id]{scroll-margin-top:16px}.trailer>video{aspect-ratio:16/9}.trailer h3 span{display:inline-block;font-weight:400}
+
+.kit-bar{position:sticky;top:0;z-index:4;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 3px 12px #3a24160a}
+.kit-inner{max-width:1180px;margin:auto;display:flex;align-items:center;gap:18px;padding:12px 20px}
+.kit-inner .complete{display:flex;align-items:center;gap:12px;flex-shrink:0;margin:0;padding:10px 18px;font-size:15px;line-height:1.3}
+.complete svg{flex:none;color:#c4df87}.complete small{display:block;color:#e1eca9;font-weight:500;font-size:12px;letter-spacing:.04em;margin-top:2px}
+.quick{display:flex;align-items:center;flex:auto;min-width:0;justify-content:space-between;gap:2px;flex-wrap:wrap}
+.quick a{display:block;white-space:nowrap;text-decoration:none;font-size:14px;color:var(--choco2);font-weight:600;padding:8px;border-radius:8px}
+.quick a:first-child{color:var(--choco);background:#e9f1d9}.quick a:hover{background:var(--cream);color:var(--choco)}
+.btn:hover{filter:brightness(1.1)}.btn:focus-visible,.quick a:focus-visible{outline:3px solid var(--pistd);outline-offset:2px}
+section[id]{scroll-margin-top:114px}#press-text h3{line-height:1.45;margin:0 0 12px;font-size:20px}
+#press-text div{overflow-wrap:anywhere;font-size:14px}#press-text a{color:#49621c}
+.press-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.press-tools .btn{margin:0}button.btn{font:inherit;font-weight:700;border:0;cursor:pointer}button[hidden]{display:none}
+.byline,.byline a{display:flex;align-items:center;gap:7px}.byline{flex-wrap:wrap;gap:6px 18px;margin:4px 0 16px;font-size:14px;color:var(--choco2)}
+.byline img{width:26px;height:26px;border-radius:50%}.byline a{font-weight:600;color:var(--choco2);text-decoration:none}.byline a:hover{text-decoration:underline}
+.byline .demo-date{color:#486022}.demo-date svg{flex:none}
+@media(min-width:901px) and (min-height:580px){
+aside{position:sticky;top:116px;max-height:calc(100vh - 138px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+}
+@media(max-width:1100px){
+.kit-inner{gap:10px;padding:10px 16px}.kit-inner .complete{font-size:14px;padding:10px 14px}.quick a{font-size:13px;padding:8px 6px}
+}
+@media(max-width:900px){
+.kit-inner{display:block;padding:10px 12px 0}.kit-inner .complete{justify-content:center;gap:8px}
+.complete small{display:inline-block;margin:0 0 0 9px;white-space:nowrap}.quick{overflow-x:auto;flex-wrap:nowrap;padding:6px 25px 6px 0;gap:8px;scrollbar-width:thin;mask-image:linear-gradient(to left,transparent,#000 23px)}
+.quick a{padding:7px 10px;font-size:14px}.kit-inner .complete span{text-align:center}
+section[id]{scroll-margin-top:140px}
+}
+@media(max-width:480px){.complete small{display:block;margin:2px 0 0}.kit-inner .complete{padding:8px 10px}.byline{font-size:13px}}
+.trailer>video{aspect-ratio:16/9}.trailer h3 span{display:inline-block;font-weight:400}
 .teasers{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px}.teasers a{color:var(--choco2)}
-aside{position:sticky;top:16px;align-self:start;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px}
+aside{align-self:start;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px}
 aside h2{margin:0 0 10px;font-size:18px}aside dl{margin:0}aside dt{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--choco2);margin-top:12px}
 aside dd{margin:2px 0 0}.btn{display:inline-block;background:var(--pist);color:#1f2a0c;font-weight:700;text-decoration:none;border-radius:10px;padding:8px 14px;margin:4px 6px 0 0}
 .btn.dark{background:var(--choco);color:var(--paper)}main section{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin-bottom:22px}
@@ -23,7 +50,7 @@ ul.feat{padding-left:20px}ul.feat li{margin:6px 0}.grid{display:grid;grid-templa
 .vids{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}video{width:100%;border-radius:8px;background:#000;display:block}
 .logos{display:grid;grid-template-columns:1.6fr 1.6fr 1fr 1fr;gap:10px}.logos figure{margin:0;min-width:0;background:#cfc3b0;border-radius:10px;padding:10px}
 .logos img{height:clamp(90px,10vw,128px);width:100%;object-fit:contain;display:block}.logos figure.light{background:#fff}.ka{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.ka img{width:100%;border-radius:8px;display:block}
-.dl{margin-top:12px}.todo{background:#ffe45c;color:#3a2416;border-radius:4px;padding:0 4px;font-weight:700;white-space:nowrap}
+.dl{margin-top:12px}
 .small{font-size:13px;color:var(--choco2)}footer{text-align:center;font-size:13px;color:var(--choco2);padding:0 0 40px}
 html:lang(ko) body{word-break:keep-all;overflow-wrap:anywhere}
 html:lang(ja) body{font-family:"Segoe UI","Yu Gothic UI","Meiryo","Hiragino Sans",system-ui,sans-serif}
@@ -42,11 +69,18 @@ header.hero img.lg{display:none}.langmenu{top:auto;bottom:8px;right:8px;font-siz
 </style></head><body>
 <header class="hero"><picture><source media="(max-width:700px)" srcset="images/keyart_logo_ja.jpg"><img class="bn" src="images/banner.jpg" alt=""></picture><img class="lg" src="images/logos/logo_ja.png" alt="Dubai Chewy Cookie Simulator">
 <details class="langmenu"><summary>日本語 ▾</summary><div><a href="index.html" lang="en">English</a><a href="index_ko.html" lang="ko">한국어</a><a href="index_ja.html" class=cur lang="ja">日本語</a><a href="index_zh-Hans.html" lang="zh-Hans">简体中文</a><a href="index_zh-Hant.html" lang="zh-Hant">繁體中文</a><a href="index_fr.html" lang="fr">Français</a><a href="index_pt-BR.html" lang="pt-BR">Português (Brasil)</a><a href="index_pt-PT.html" lang="pt-PT">Português (Portugal)</a><a href="index_th.html" lang="th">ไทย</a><a href="index_vi.html" lang="vi">Tiếng Việt</a></div></details></header>
+<div class="kit-bar"><div class="kit-inner">
+<a class="btn dark complete" href="https://github.com/HopeSimulationStudio/presskit/releases/download/presskit-2026-12-16/DubaiChewyCookieSimulator_CompletePressKit.zip" title="387,817,068 B" download>
+<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5"/></svg>
+<span>プレスキット一式をダウンロード<small>ZIP · 387.82 MB</small></span></a>
+<nav class="quick" aria-label="プレスキット"><a href="#press-release">プレスリリース</a><a href="#trailer">動画</a><a href="#screenshots">スクリーンショット</a><a href="#keyart">キーアート</a><a href="#logos">ロゴ・アイコン</a><a href="#developer">開発者について</a><a href="#contact">お問い合わせ</a></nav>
+</div></div>
 <div class="wrap">
 <aside><h2>基本情報</h2><dl>
 <dt>開発元</dt><dd>Hope Simulation Studio</dd>
+<dt>開発体制</dt><dd>個人開発（1名）</dd>
 <dt>所在地</dt><dd>韓国・ソウル</dd>
-<dt>リリース日</dt><dd>無料体験版 — 2027年1月8日（予定）<br>製品版 — 2027年（近日登場）</dd>
+<dt>リリース日</dt><dd>Steam 無料体験版 — 2027年1月8日（予定）<br>製品版 — 2027年（近日登場）</dd>
 <dt>プラットフォーム</dt><dd>Windows PC — Steam・STOVE</dd>
 <dt>価格</dt><dd>体験版 — 無料<br>製品版 — 未定</dd>
 <dt>対応言語</dt><dd>英語、韓国語、日本語、中国語（簡体字）、中国語（繁体字）、フランス語、ポルトガル語（ブラジル）、ポルトガル語（ポルトガル）、タイ語、ベトナム語</dd>
@@ -57,11 +91,31 @@ header.hero img.lg{display:none}.langmenu{top:auto;bottom:8px;right:8px;font-siz
 <dt>SNS</dt><dd>X — <a href="https://x.com/HopeSimStudio">@HopeSimStudio</a><br>YouTube — <a href="https://www.youtube.com/@HopeSimulationStudio-m1i">Hope Simulation Studio</a></dd>
 </dl></aside>
 <main>
-<section><h1>Dubai Chewy Cookie Simulator</h1><p class="tag">小さなデザートカフェを開いたら、繁盛しすぎて大騒ぎ！</p><p>小さなデザートカフェを開いたら、行列が通りの先まで！ドバイもちもちクッキーを手作りして、注文ごとにお会計し、お店のすべてをひとりで切り盛りする、てんてこ舞いの一人称経営シミュレーション。舞台は韓国の大学街です。</p>
-<nav class="quick"><a class="btn dark" href="#trailer">▶ ゲームプレイトレーラー</a><a class="btn" href="#keyart">キーアート</a><a class="btn" href="#logos">ロゴ・アイコン</a><a class="btn" href="#screenshots">スクリーンショット</a></nav></section>
+<section><h1>Dubai Chewy Cookie Simulator</h1>
+<div class="byline">
+<a href="#developer"><img src="images/logos/icon.png" alt=""><span>Hope Simulation Studio · 個人開発（1名）</span></a>
+<a class="demo-date" href="https://store.steampowered.com/app/4427080"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15h3"/></svg>Steam 無料体験版 — 2027年1月8日（予定）</a>
+</div>
+<p class="tag">小さなデザートカフェを開いたら、繁盛しすぎて大騒ぎ！</p><p>小さなデザートカフェを開いたら、行列が通りの先まで！ドバイもちもちクッキーを手作りして、注文ごとにお会計し、お店のすべてをひとりで切り盛りする、てんてこ舞いの一人称経営シミュレーション。舞台は韓国の大学街です。</p>
+</section>
 <section><h2>ゲーム紹介</h2><p>『Dubai Chewy Cookie Simulator』は、クッキー作りから包装、お会計、お店の切り盛りまで、すべてを自分でこなす一人称経営シミュレーションです。店主も、調理担当も、レジ係も、すべてあなた。この両手だけで、お店を回しきれるでしょうか？</p><p>ピスタチオの殻をむいて砕き、マシュマロを溶かし、ココアを混ぜたら、クッキーをひとつずつ手で丸めてコーティング。届いた段ボールを開けるところからプレートを埋めるまで、すべての工程があなたの手にかかっています。</p><p>注文を受けて、POSでお会計して、カウンター越しにクッキーを手渡しましょう。目の前のお客さんを先に対応する？　それとも次のお客さんのためにクッキーを作り足す？　何を優先するか決めるのが、店主の仕事です。</p><p>タブレットで材料を注文して店先まで届けてもらい、ローンの返済も忘れずに。どれだけ注文するか、クッキーをいくつ用意しておくか、棚のどこに何を置くかは、すべてあなた次第です。</p><p>低層の集合住宅と小さなお店が並ぶ韓国の大学街の路地が、朝から夜まであなたの職場です。見慣れた風景のようでいて、注文と注文のあいだには、ちょっと変わった出来事が待っています。</p></section>
 <section><h2>体験版について</h2><p>無料体験版では、カフェを開いて最初の数日間をプレイできます。クッキーを手作りし、カウンターに並ぶお客さんに対応して、翌日に使う材料を注文しましょう。</p></section>
 <section><h2>特徴</h2><ul class="feat"><li><b>クッキーはすべて、この両手で</b> — ピスタチオの殻をむいて砕き、マシュマロを溶かし、ココアを混ぜたら、クッキーをひとつずつ丸めてコーティング。</li><li><b>店主はひとり、お客さんは大行列</b> — 注文を受けて、POSでお会計、カウンター越しにクッキーを手渡し。</li><li><b>稼いだお金は、またお店へ</b> — タブレットで材料を注文し、店先で荷物を受け取り、ローンを返済して、棚に材料を補充。</li><li><b>ちょっと普通じゃない街</b> — 朝から夜まで続く韓国の大学街の路地。注文と注文のあいだには、ちょっと変わった出来事も。</li><li>10言語でプレイ可能。コントローラーに一部対応。</li></ul></section>
+<section id="press-release"><h2>プレスリリース</h2>
+<div id="press-text"><h3>『Dubai Chewy Cookie Simulator』の無料体験版、2027年1月8日にSteamで配信予定</h3>
+
+<p>韓国・ソウルを拠点に一人でゲームを制作するインディースタジオHope Simulation Studioは、2027年1月8日、一人称経営シミュレーション『Dubai Chewy Cookie Simulator』の無料体験版をSteamで配信する予定です。</p>
+
+<p>舞台は韓国の大学街の路地にある小さなデザートカフェ。プレイヤーは店主として、ドバイもちもちクッキーを手作りし、箱詰めや注文の受付、POSレジでの会計、材料の発注まで一人でこなします。次々とお客さんが訪れる中、仕込みと接客のバランスをどう取るかが経営の鍵を握ります。</p>
+
+<p>無料体験版では、カフェを開店してからの数日間を体験できます。日本語、韓国語、英語を含む全10言語に対応し、製品版は2027年に発売予定です。</p>
+
+<div>- Steam: <a href="https://store.steampowered.com/app/4427080">https://store.steampowered.com/app/4427080</a></div>
+<div>- プレスキット: <a href="https://hopesimulationstudio.github.io/presskit/index_ja.html">https://hopesimulationstudio.github.io/presskit/index_ja.html</a></div>
+<div>- 報道関係のお問い合わせ: <a href="mailto:dubaichewycookiesim@gmail.com">dubaichewycookiesim@gmail.com</a></div></div>
+<div class="dl press-tools"><button id="copy" type="button" class="btn dark" hidden data-ok="コピーしました" data-manual="本文を選択しました。コピー操作を行ってください。">本文をコピー</button>
+<a class="btn" href="downloads/DubaiChewyCookieSimulator_PressRelease_ja.txt" download>TXTをダウンロード</a>
+<span class="small" role="status" id="copy-status"></span></div></section>
 <section class="trailer" id="trailer"><h2>動画</h2><h3>ゲームプレイトレーラー <span class="small">英語版・1分23秒・1920×1080・60fps</span></h3>
 <video src="downloads/DubaiChewyCookieSimulator_GameplayTrailer_EN.mp4" aria-label="ゲームプレイトレーラー" controls playsinline preload="none" poster="images/gameplay_trailer.jpg"></video>
 <div class="dl"><a class="btn dark" href="downloads/DubaiChewyCookieSimulator_GameplayTrailer_EN.mp4" download>ダウンロード MP4 (71 MB)</a>
@@ -77,10 +131,24 @@ header.hero img.lg{display:none}.langmenu{top:auto;bottom:8px;right:8px;font-siz
 <section id="logos"><h2>ロゴ・アイコン</h2><div class="logos"><figure><img src="images/logos/logo_ja.png" alt="Logo ja"></figure><figure><img src="images/logos/logo_EN.png" alt="Logo EN"></figure>
 <figure><img src="images/logos/icon.png" alt="Icon"></figure><figure class="light"><img src="images/logos/studio.png" alt="Hope Simulation Studio"></figure></div>
 <div class="dl"><a class="btn dark" href="downloads/DubaiChewyCookieSimulator_Logos.zip" download>ロゴ・アイコン一式 ZIP · 45 MB</a></div></section>
-
-
+<section id="developer"><h2>開発者について</h2><p>Hope Simulation Studioは、韓国・ソウルを拠点に一人でゲームを制作するインディースタジオです。身近な日常を題材に、さまざまな仕組みがプレイヤーの操作に応じて作用し合うシミュレーションゲームを開発しています。</p><p>『Dubai Chewy Cookie Simulator』は、企画からプログラミング、グラフィック、ゲームデザインまで、一人の開発者が手がけています。</p></section>
 <section><h2>動画・配信について</h2><p>本作の配信、録画、動画のアップロードはご自由にどうぞ。収益化も可能です。事前の許可は必要ありません。</p></section>
-<section><h2>お問い合わせ</h2><p>報道・ビジネス窓口: <a href="mailto:dubaichewycookiesim@gmail.com">dubaichewycookiesim@gmail.com</a><br>X — <a href="https://x.com/HopeSimStudio">@HopeSimStudio</a><br>YouTube — <a href="https://www.youtube.com/@HopeSimulationStudio-m1i">Hope Simulation Studio</a></p></section>
+<section id="contact"><h2>お問い合わせ</h2><p>報道・ビジネス窓口: <a href="mailto:dubaichewycookiesim@gmail.com">dubaichewycookiesim@gmail.com</a><br>X — <a href="https://x.com/HopeSimStudio">@HopeSimStudio</a><br>YouTube — <a href="https://www.youtube.com/@HopeSimulationStudio-m1i">Hope Simulation Studio</a></p></section>
 </main></div>
-<footer>プレスキット最終更新：2026-12-16。構成はpresskit()に準拠しています。</footer>
+<footer>プレスキット最終更新：2026-12-16 12:25 KST。構成はpresskit()に準拠しています。</footer>
+<script>
+const button = document.getElementById("copy");
+button.hidden = false;
+button.addEventListener("click", async () => {
+  const article = document.getElementById("press-text");
+  const status = document.getElementById("copy-status");
+  try {
+    await navigator.clipboard.writeText(article.textContent.trim());
+    status.textContent = button.dataset.ok;
+  } catch {
+    window.getSelection().selectAllChildren(article);
+    status.textContent = button.dataset.manual;
+  }
+});
+</script>
 </body></html>

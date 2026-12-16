@@ -10,10 +10,37 @@
 a{color:var(--pistd)}header.hero{position:relative;background:#2b1a10}header.hero img.bn{display:block;width:100%;height:auto;max-height:620px;object-fit:cover}
 header.hero img.lg{position:absolute;left:3%;top:5%;width:20%;max-height:42%;object-fit:contain;object-position:left top;filter:drop-shadow(0 4px 10px #2b1a1080)}
 .wrap{max-width:1180px;margin:0 auto;padding:28px 20px 60px;display:grid;grid-template-columns:300px minmax(0,1fr);gap:36px}
-.quick{display:flex;gap:8px;flex-wrap:wrap}.quick a{margin:0}.btn:hover{filter:brightness(1.1)}
-section[id]{scroll-margin-top:16px}.trailer>video{aspect-ratio:16/9}.trailer h3 span{display:inline-block;font-weight:400}
+
+.kit-bar{position:sticky;top:0;z-index:4;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 3px 12px #3a24160a}
+.kit-inner{max-width:1180px;margin:auto;display:flex;align-items:center;gap:18px;padding:12px 20px}
+.kit-inner .complete{display:flex;align-items:center;gap:12px;flex-shrink:0;margin:0;padding:10px 18px;font-size:15px;line-height:1.3}
+.complete svg{flex:none;color:#c4df87}.complete small{display:block;color:#e1eca9;font-weight:500;font-size:12px;letter-spacing:.04em;margin-top:2px}
+.quick{display:flex;align-items:center;flex:auto;min-width:0;justify-content:space-between;gap:2px;flex-wrap:wrap}
+.quick a{display:block;white-space:nowrap;text-decoration:none;font-size:14px;color:var(--choco2);font-weight:600;padding:8px;border-radius:8px}
+.quick a:first-child{color:var(--choco);background:#e9f1d9}.quick a:hover{background:var(--cream);color:var(--choco)}
+.btn:hover{filter:brightness(1.1)}.btn:focus-visible,.quick a:focus-visible{outline:3px solid var(--pistd);outline-offset:2px}
+section[id]{scroll-margin-top:114px}#press-text h3{line-height:1.45;margin:0 0 12px;font-size:20px}
+#press-text div{overflow-wrap:anywhere;font-size:14px}#press-text a{color:#49621c}
+.press-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.press-tools .btn{margin:0}button.btn{font:inherit;font-weight:700;border:0;cursor:pointer}button[hidden]{display:none}
+.byline,.byline a{display:flex;align-items:center;gap:7px}.byline{flex-wrap:wrap;gap:6px 18px;margin:4px 0 16px;font-size:14px;color:var(--choco2)}
+.byline img{width:26px;height:26px;border-radius:50%}.byline a{font-weight:600;color:var(--choco2);text-decoration:none}.byline a:hover{text-decoration:underline}
+.byline .demo-date{color:#486022}.demo-date svg{flex:none}
+@media(min-width:901px) and (min-height:580px){
+aside{position:sticky;top:116px;max-height:calc(100vh - 138px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+}
+@media(max-width:1100px){
+.kit-inner{gap:10px;padding:10px 16px}.kit-inner .complete{font-size:14px;padding:10px 14px}.quick a{font-size:13px;padding:8px 6px}
+}
+@media(max-width:900px){
+.kit-inner{display:block;padding:10px 12px 0}.kit-inner .complete{justify-content:center;gap:8px}
+.complete small{display:inline-block;margin:0 0 0 9px;white-space:nowrap}.quick{overflow-x:auto;flex-wrap:nowrap;padding:6px 25px 6px 0;gap:8px;scrollbar-width:thin;mask-image:linear-gradient(to left,transparent,#000 23px)}
+.quick a{padding:7px 10px;font-size:14px}.kit-inner .complete span{text-align:center}
+section[id]{scroll-margin-top:140px}
+}
+@media(max-width:480px){.complete small{display:block;margin:2px 0 0}.kit-inner .complete{padding:8px 10px}.byline{font-size:13px}}
+.trailer>video{aspect-ratio:16/9}.trailer h3 span{display:inline-block;font-weight:400}
 .teasers{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px}.teasers a{color:var(--choco2)}
-aside{position:sticky;top:16px;align-self:start;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px}
+aside{align-self:start;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px}
 aside h2{margin:0 0 10px;font-size:18px}aside dl{margin:0}aside dt{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--choco2);margin-top:12px}
 aside dd{margin:2px 0 0}.btn{display:inline-block;background:var(--pist);color:#1f2a0c;font-weight:700;text-decoration:none;border-radius:10px;padding:8px 14px;margin:4px 6px 0 0}
 .btn.dark{background:var(--choco);color:var(--paper)}main section{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin-bottom:22px}
@@ -23,7 +50,7 @@ ul.feat{padding-left:20px}ul.feat li{margin:6px 0}.grid{display:grid;grid-templa
 .vids{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}video{width:100%;border-radius:8px;background:#000;display:block}
 .logos{display:grid;grid-template-columns:1.6fr 1.6fr 1fr 1fr;gap:10px}.logos figure{margin:0;min-width:0;background:#cfc3b0;border-radius:10px;padding:10px}
 .logos img{height:clamp(90px,10vw,128px);width:100%;object-fit:contain;display:block}.logos figure.light{background:#fff}.ka{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.ka img{width:100%;border-radius:8px;display:block}
-.dl{margin-top:12px}.todo{background:#ffe45c;color:#3a2416;border-radius:4px;padding:0 4px;font-weight:700;white-space:nowrap}
+.dl{margin-top:12px}
 .small{font-size:13px;color:var(--choco2)}footer{text-align:center;font-size:13px;color:var(--choco2);padding:0 0 40px}
 html:lang(ko) body{word-break:keep-all;overflow-wrap:anywhere}
 html:lang(ja) body{font-family:"Segoe UI","Yu Gothic UI","Meiryo","Hiragino Sans",system-ui,sans-serif}
@@ -42,11 +69,18 @@ header.hero img.lg{display:none}.langmenu{top:auto;bottom:8px;right:8px;font-siz
 </style></head><body>
 <header class="hero"><picture><source media="(max-width:700px)" srcset="images/keyart_logo_zh-Hant.jpg"><img class="bn" src="images/banner.jpg" alt=""></picture><img class="lg" src="images/logos/logo_zh-Hant.png" alt="Dubai Chewy Cookie Simulator">
 <details class="langmenu"><summary>繁體中文 ▾</summary><div><a href="index.html" lang="en">English</a><a href="index_ko.html" lang="ko">한국어</a><a href="index_ja.html" lang="ja">日本語</a><a href="index_zh-Hans.html" lang="zh-Hans">简体中文</a><a href="index_zh-Hant.html" class=cur lang="zh-Hant">繁體中文</a><a href="index_fr.html" lang="fr">Français</a><a href="index_pt-BR.html" lang="pt-BR">Português (Brasil)</a><a href="index_pt-PT.html" lang="pt-PT">Português (Portugal)</a><a href="index_th.html" lang="th">ไทย</a><a href="index_vi.html" lang="vi">Tiếng Việt</a></div></details></header>
+<div class="kit-bar"><div class="kit-inner">
+<a class="btn dark complete" href="https://github.com/HopeSimulationStudio/presskit/releases/download/presskit-2026-12-16/DubaiChewyCookieSimulator_CompletePressKit.zip" title="387,817,068 B" download>
+<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5"/></svg>
+<span>下載完整媒體資料包<small>ZIP · 387.82 MB</small></span></a>
+<nav class="quick" aria-label="媒體資料包"><a href="#press-release">新聞稿</a><a href="#trailer">影片</a><a href="#screenshots">截圖</a><a href="#keyart">主視覺圖</a><a href="#logos">Logo與圖示</a><a href="#developer">關於開發者</a><a href="#contact">聯絡方式</a></nav>
+</div></div>
 <div class="wrap">
 <aside><h2>基本資訊</h2><dl>
 <dt>開發商</dt><dd>Hope Simulation Studio</dd>
+<dt>開發團隊</dt><dd>一人獨立開發</dd>
 <dt>所在地</dt><dd>韓國首爾</dd>
-<dt>發售日期</dt><dd>免費試玩版 — 2027年1月8日（預定）<br>正式版 — 2027年（即將推出）</dd>
+<dt>發售日期</dt><dd>Steam 免費試玩版 — 2027年1月8日（預定）<br>正式版 — 2027年（即將推出）</dd>
 <dt>平台</dt><dd>Windows PC — Steam · STOVE</dd>
 <dt>價格</dt><dd>試玩版 — 免費<br>正式版 — 未定</dd>
 <dt>支援語言</dt><dd>英文、韓文、日文、簡體中文、繁體中文、法文、葡萄牙文（巴西）、葡萄牙文（葡萄牙）、泰文、越南文</dd>
@@ -57,11 +91,31 @@ header.hero img.lg{display:none}.langmenu{top:auto;bottom:8px;right:8px;font-siz
 <dt>社群媒體</dt><dd>X — <a href="https://x.com/HopeSimStudio">@HopeSimStudio</a><br>YouTube — <a href="https://www.youtube.com/@HopeSimulationStudio-m1i">Hope Simulation Studio</a></dd>
 </dl></aside>
 <main>
-<section><h1>Dubai Chewy Cookie Simulator</h1><p class="tag">開了一間小小的甜點店，沒想到生意好到忙翻天！</p><p>開了一間小甜點店，沒想到門口排起長長人龍！親手製作杜拜Q軟餅乾、一筆筆結帳，一個人撐起整間店。這是一款以韓國大學巷弄為舞台、忙到不可開交的第一人稱經營模擬遊戲。</p>
-<nav class="quick"><a class="btn dark" href="#trailer">▶ 實機遊玩預告片</a><a class="btn" href="#keyart">主視覺圖</a><a class="btn" href="#logos">Logo與圖示</a><a class="btn" href="#screenshots">截圖</a></nav></section>
+<section><h1>Dubai Chewy Cookie Simulator</h1>
+<div class="byline">
+<a href="#developer"><img src="images/logos/icon.png" alt=""><span>Hope Simulation Studio · 一人獨立開發</span></a>
+<a class="demo-date" href="https://store.steampowered.com/app/4427080"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15h3"/></svg>Steam 免費試玩版 — 2027年1月8日（預定）</a>
+</div>
+<p class="tag">開了一間小小的甜點店，沒想到生意好到忙翻天！</p><p>開了一間小甜點店，沒想到門口排起長長人龍！親手製作杜拜Q軟餅乾、一筆筆結帳，一個人撐起整間店。這是一款以韓國大學巷弄為舞台、忙到不可開交的第一人稱經營模擬遊戲。</p>
+</section>
 <section><h2>遊戲介紹</h2><p>《Dubai Chewy Cookie Simulator》是一款第一人稱經營模擬遊戲。做餅乾、包裝、結帳、打理店面，全都自己來。老闆、廚師、收銀員，通通都是你。只靠這雙手，你顧得了整間店嗎？</p><p>替開心果剝殼並磨碎、融化棉花糖、拌入可可，再把每一塊餅乾親手搓圓、裹粉。從拆開宅配紙箱到擺滿烤盤，每個步驟都由你親自完成。</p><p>接單、用POS結帳，再隔著櫃檯把餅乾交給客人。要先招呼眼前的客人，還是替下一位多做幾塊餅乾？決定先做什麼，就是老闆的工作。</p><p>用平板訂購食材、等著送貨到店門口，還得按時繳貸款。要訂多少貨、先做好多少餅乾、架上的東西怎麼擺，全都由你決定。</p><p>低樓層公寓與小店林立的韓國大學巷弄，從早到晚都是你的工作場所。看起來再熟悉不過，但在一筆筆訂單之間，總有些奇妙的事情等著你。</p></section>
 <section><h2>關於試玩版</h2><p>免費試玩版可以玩到甜點店開張的頭幾天：親手製作餅乾、在櫃檯招呼排隊的客人，並為隔天訂購食材。</p></section>
 <section><h2>遊戲特色</h2><ul class="feat"><li><b>親手做好每一塊餅乾</b> — 替開心果剝殼並磨碎、融化棉花糖、拌入可可，再把每一塊餅乾親手搓圓、裹粉。</li><li><b>老闆只有一個，客人排成長龍</b> — 接單、用POS結帳，再隔著櫃檯把餅乾交給客人。</li><li><b>賺來的每一塊錢，都回到店裡</b> — 用平板訂購食材、在店門口收貨、償還貸款，再把貨架補滿。</li><li><b>這個街區，好像沒那麼普通</b> — 從早到晚的韓國大學巷弄，在一筆筆訂單之間，還會冒出幾件奇妙的小插曲。</li><li>支援10種語言，部分支援控制器。</li></ul></section>
+<section id="press-release"><h2>新聞稿</h2>
+<div id="press-text"><h3>《Dubai Chewy Cookie Simulator》預計於2027年1月8日在 Steam 推出免費試玩版</h3>
+
+<p>位於韓國首爾的一人獨立遊戲工作室 Hope Simulation Studio 預計於2027年1月8日在 Steam 推出第一人稱經營模擬遊戲《Dubai Chewy Cookie Simulator》的免費試玩版。</p>
+
+<p>玩家將化身為韓國大學商圈巷弄裡一間甜點咖啡店的老闆。從親手製作杜拜Q軟餅乾，到包裝、接單、操作 POS 系統結帳及訂購食材，店內大小事都要一手包辦。面對絡繹不絕的客人，如何兼顧餅乾製作與櫃檯服務是經營的關鍵。</p>
+
+<p>免費試玩版可體驗咖啡店開張後頭幾天的經營生活。遊戲支援繁體中文、韓文、英文、日文等10種語言，正式版預計於2027年推出。</p>
+
+<div>- Steam: <a href="https://store.steampowered.com/app/4427080">https://store.steampowered.com/app/4427080</a></div>
+<div>- 媒體資料包: <a href="https://hopesimulationstudio.github.io/presskit/index_zh-Hant.html">https://hopesimulationstudio.github.io/presskit/index_zh-Hant.html</a></div>
+<div>- 媒體聯絡: <a href="mailto:dubaichewycookiesim@gmail.com">dubaichewycookiesim@gmail.com</a></div></div>
+<div class="dl press-tools"><button id="copy" type="button" class="btn dark" hidden data-ok="已複製" data-manual="已選取全文，請使用複製功能。">複製全文</button>
+<a class="btn" href="downloads/DubaiChewyCookieSimulator_PressRelease_zh-Hant.txt" download>下載 TXT</a>
+<span class="small" role="status" id="copy-status"></span></div></section>
 <section class="trailer" id="trailer"><h2>影片</h2><h3>實機遊玩預告片 <span class="small">英文版 · 1分23秒 · 1920×1080 · 60 fps</span></h3>
 <video src="downloads/DubaiChewyCookieSimulator_GameplayTrailer_EN.mp4" aria-label="實機遊玩預告片" controls playsinline preload="none" poster="images/gameplay_trailer.jpg"></video>
 <div class="dl"><a class="btn dark" href="downloads/DubaiChewyCookieSimulator_GameplayTrailer_EN.mp4" download>下載 MP4 (71 MB)</a>
@@ -77,10 +131,24 @@ header.hero img.lg{display:none}.langmenu{top:auto;bottom:8px;right:8px;font-siz
 <section id="logos"><h2>Logo與圖示</h2><div class="logos"><figure><img src="images/logos/logo_zh-Hant.png" alt="Logo zh-Hant"></figure><figure><img src="images/logos/logo_EN.png" alt="Logo EN"></figure>
 <figure><img src="images/logos/icon.png" alt="Icon"></figure><figure class="light"><img src="images/logos/studio.png" alt="Hope Simulation Studio"></figure></div>
 <div class="dl"><a class="btn dark" href="downloads/DubaiChewyCookieSimulator_Logos.zip" download>全部Logo與圖示 ZIP · 45 MB</a></div></section>
-
-
+<section id="developer"><h2>關於開發者</h2><p>Hope Simulation Studio 是位於韓國首爾的一人獨立遊戲工作室。工作室從熟悉的日常生活取材，結合各種遊戲系統與玩家的實際操作，開發模擬遊戲。</p><p>《Dubai Chewy Cookie Simulator》從企劃、程式設計、美術到遊戲設計，都由一位開發者獨力負責。</p></section>
 <section><h2>影片與直播政策</h2><p>歡迎自由直播、錄製及上傳本遊戲的影片，也可以透過這些影片賺取收益，不需要事先徵求我們的同意。</p></section>
-<section><h2>聯絡方式</h2><p>媒體與商務洽詢: <a href="mailto:dubaichewycookiesim@gmail.com">dubaichewycookiesim@gmail.com</a><br>X — <a href="https://x.com/HopeSimStudio">@HopeSimStudio</a><br>YouTube — <a href="https://www.youtube.com/@HopeSimulationStudio-m1i">Hope Simulation Studio</a></p></section>
+<section id="contact"><h2>聯絡方式</h2><p>媒體與商務洽詢: <a href="mailto:dubaichewycookiesim@gmail.com">dubaichewycookiesim@gmail.com</a><br>X — <a href="https://x.com/HopeSimStudio">@HopeSimStudio</a><br>YouTube — <a href="https://www.youtube.com/@HopeSimulationStudio-m1i">Hope Simulation Studio</a></p></section>
 </main></div>
-<footer>媒體資料包最後更新：2026-12-16。版面參照presskit()。</footer>
+<footer>媒體資料包最後更新：2026-12-16 12:25 KST。版面參照presskit()。</footer>
+<script>
+const button = document.getElementById("copy");
+button.hidden = false;
+button.addEventListener("click", async () => {
+  const article = document.getElementById("press-text");
+  const status = document.getElementById("copy-status");
+  try {
+    await navigator.clipboard.writeText(article.textContent.trim());
+    status.textContent = button.dataset.ok;
+  } catch {
+    window.getSelection().selectAllChildren(article);
+    status.textContent = button.dataset.manual;
+  }
+});
+</script>
 </body></html>
