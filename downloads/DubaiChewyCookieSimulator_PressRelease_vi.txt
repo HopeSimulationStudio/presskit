@@ -7,5 +7,6 @@ Người chơi vào vai chủ một tiệm bánh nhỏ trong con hẻm gần tr�
 Bản demo miễn phí cho người chơi trải nghiệm những ngày đầu mở tiệm. Game hỗ trợ 10 ngôn ngữ, trong đó có tiếng Việt, tiếng Hàn, tiếng Anh và tiếng Nhật. Phiên bản đầy đủ dự kiến ra mắt trong năm 2027.
 
 - Steam: https://store.steampowered.com/app/4427080
+- STOVE: https://store.onstove.com/en/games/105781
 - Bộ tài liệu báo chí: https://hopesimulationstudio.github.io/presskit/index_vi.html
 - Liên hệ báo chí: dubaichewycookiesim@gmail.com

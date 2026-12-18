@@ -7,5 +7,6 @@ O jogador gere uma pequena pastelaria numa rua de um bairro universitário sul-c
 A demo gratuita permite acompanhar os primeiros dias de funcionamento da pastelaria. O jogo tem suporte para 10 idiomas, incluindo português de Portugal, coreano, inglês e japonês. O lançamento da versão completa está previsto para 2027.
 
 - Steam: https://store.steampowered.com/app/4427080
+- STOVE: https://store.onstove.com/en/games/105781
 - Kit de imprensa: https://hopesimulationstudio.github.io/presskit/index_pt-PT.html
 - Contacto de imprensa: dubaichewycookiesim@gmail.com

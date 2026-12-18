@@ -7,5 +7,6 @@ Dans une ruelle d’un quartier universitaire coréen, les joueurs prennent les 
 La démo gratuite permet de vivre les premiers jours d’activité du café. Le jeu prend en charge 10 langues, dont le français, le coréen, l’anglais et le japonais. La sortie de la version complète est prévue en 2027.
 
 - Steam: https://store.steampowered.com/app/4427080
+- STOVE: https://store.onstove.com/en/games/105781
 - Dossier de presse: https://hopesimulationstudio.github.io/presskit/index_fr.html
 - Contact presse: dubaichewycookiesim@gmail.com

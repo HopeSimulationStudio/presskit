@@ -7,5 +7,6 @@ Set in a Korean university neighborhood, the game puts players in charge of a sm
 The free demo introduces players to the opening days of their café. The game supports 10 languages, and the full release is planned for 2027.
 
 - Steam: https://store.steampowered.com/app/4427080
+- STOVE: https://store.onstove.com/en/games/105781
 - Press Kit: https://hopesimulationstudio.github.io/presskit/
 - Press inquiries: dubaichewycookiesim@gmail.com

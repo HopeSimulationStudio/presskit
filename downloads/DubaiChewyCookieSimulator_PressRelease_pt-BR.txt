@@ -7,5 +7,6 @@ O jogador assume uma pequena doceria em uma rua de um bairro universitário da C
 A demo gratuita apresenta os primeiros dias de funcionamento da doceria. O jogo oferece suporte a 10 idiomas, incluindo português do Brasil, coreano, inglês e japonês. A versão completa está prevista para 2027.
 
 - Steam: https://store.steampowered.com/app/4427080
+- STOVE: https://store.onstove.com/en/games/105781
 - Kit de imprensa: https://hopesimulationstudio.github.io/presskit/index_pt-BR.html
 - Contato para imprensa: dubaichewycookiesim@gmail.com

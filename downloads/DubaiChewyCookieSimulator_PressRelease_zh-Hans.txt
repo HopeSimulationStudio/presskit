@@ -7,5 +7,6 @@
 免费试玩版让玩家体验咖啡店开业最初几天的经营生活。游戏支持简体中文、韩语、英语、日语等10种语言，正式版计划于2027年推出。
 
 - Steam: https://store.steampowered.com/app/4427080
+- STOVE: https://store.onstove.com/en/games/105781
 - 媒体资料包: https://hopesimulationstudio.github.io/presskit/index_zh-Hans.html
 - 媒体联系: dubaichewycookiesim@gmail.com

@@ -7,5 +7,6 @@
 無料体験版では、カフェを開店してからの数日間を体験できます。日本語、韓国語、英語を含む全10言語に対応し、製品版は2027年に発売予定です。
 
 - Steam: https://store.steampowered.com/app/4427080
+- STOVE: https://store.onstove.com/en/games/105781
 - プレスキット: https://hopesimulationstudio.github.io/presskit/index_ja.html
 - 報道関係のお問い合わせ: dubaichewycookiesim@gmail.com
